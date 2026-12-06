@@ -5,56 +5,51 @@ const nextBtn = document.getElementById("nextBtn");
 
 let step = 0;
 
-nextBtn.addEventListener("click", function () {
+nextBtn.onclick = function () {
 
-    if (step === 0) {
+    step++;
 
-        monkey.src = "monkey-surprised.png";
+    switch(step) {
 
-        title.textContent = "DATA VERIFIED";
+        case 1:
+            monkey.src = "./monkey-surprised.png";
 
-        message.innerHTML =
-            'Scanning messages...<br><br>' +
-            'Checking evidence...<br><br>' +
-            'WAIT...<br><br>' +
-            'Paulina really said:<br><br>' +
-            '❤️ "I love you too" ❤️';
+            title.innerHTML = "DATA VERIFIED";
 
-        nextBtn.textContent = "Yes. It's true.";
+            message.innerHTML =
+                "Scanning messages...<br><br>" +
+                "Checking evidence...<br><br>" +
+                "WAIT...<br><br>" +
+                "Paulina really said:<br><br>" +
+                "❤️ I love you too ❤️";
 
-        step = 1;
+            nextBtn.innerHTML = "Yes. It's true.";
+            break;
+
+        case 2:
+            monkey.src = "./monkey-approves.png";
+
+            title.innerHTML = "FINAL REVIEW";
+
+            message.innerHTML =
+                "After careful investigation...<br><br>" +
+                "The Monkey Council has reached a unanimous decision.";
+
+            nextBtn.innerHTML = "Reveal Decision";
+            break;
+
+        case 3:
+            monkey.src = "./monkey-celebrate.png";
+
+            title.innerHTML = "✅ MONKEY APPROVED";
+
+            message.innerHTML =
+                "✅ Relationship Approved<br><br>" +
+                "✅ Paulina Approved<br><br>" +
+                "✅ Amine Approved<br><br>" +
+                "❤️ Love Detected";
+
+            nextBtn.style.display = "none";
+            break;
     }
-
-    else if (step === 1) {
-
-        monkey.src = "monkey-approves.png";
-
-        title.textContent = "FINAL REVIEW";
-
-        message.innerHTML =
-            'After careful investigation...<br><br>' +
-            'The Monkey Council has reached a unanimous decision.';
-
-        nextBtn.textContent = "Reveal Decision";
-
-        step = 2;
-    }
-
-    else if (step === 2) {
-
-        monkey.src = "monkey-celebrate.png";
-
-        title.textContent = "✅ MONKEY APPROVED";
-
-        message.innerHTML =
-            '✅ Relationship Approved<br><br>' +
-            '✅ Paulina Approved<br><br>' +
-            '✅ Mohamed Approved<br><br>' +
-            '❤️ Love Detected';
-
-        nextBtn.style.display = "none";
-
-        step = 3;
-    }
-
-});
+};
