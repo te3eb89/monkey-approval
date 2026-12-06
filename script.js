@@ -5,60 +5,56 @@ const nextBtn = document.getElementById("nextBtn");
 
 let step = 0;
 
-nextBtn.addEventListener("click", () => {
+nextBtn.addEventListener("click", function () {
 
-  step++;
+    if (step === 0) {
 
-  if (step === 1) {
+        monkey.src = "monkey-surprised.png";
 
-    monkey.src = "monkey-surprised.png";
+        title.textContent = "DATA VERIFIED";
 
-    title.innerHTML = "DATA VERIFIED";
+        message.innerHTML =
+            'Scanning messages...<br><br>' +
+            'Checking evidence...<br><br>' +
+            'WAIT...<br><br>' +
+            'Paulina really said:<br><br>' +
+            '❤️ "I love you too" ❤️';
 
-    message.innerHTML = `
-      Scanning messages...<br><br>
-      Checking evidence...<br><br>
-      WAIT...<br><br>
-      Paulina really said:
-      <br><br>
-      ❤️ "I love you too" ❤️
-    `;
+        nextBtn.textContent = "Yes. It's true.";
 
-    nextBtn.innerText = "Yes. It's true.";
+        step = 1;
+    }
 
-  }
+    else if (step === 1) {
 
-  else if (step === 2) {
+        monkey.src = "monkey-approves.png";
 
-    monkey.src = "monkey-approves.png";
+        title.textContent = "FINAL REVIEW";
 
-    title.innerHTML = "FINAL REVIEW";
+        message.innerHTML =
+            'After careful investigation...<br><br>' +
+            'The Monkey Council has reached a unanimous decision.';
 
-    message.innerHTML = `
-      After careful investigation,<br><br>
-      the Monkey Council has reached<br><br>
-      a unanimous decision.
-    `;
+        nextBtn.textContent = "Reveal Decision";
 
-    nextBtn.innerText = "Reveal Decision";
+        step = 2;
+    }
 
-  }
+    else if (step === 2) {
 
-  else if (step === 3) {
+        monkey.src = "monkey-celebrate.png";
 
-    monkey.src = "monkey-celebrate.png";
+        title.textContent = "✅ MONKEY APPROVED";
 
-    title.innerHTML = "✅ MONKEY APPROVED";
+        message.innerHTML =
+            '✅ Relationship Approved<br><br>' +
+            '✅ Paulina Approved<br><br>' +
+            '✅ Mohamed Approved<br><br>' +
+            '❤️ Love Detected';
 
-    message.innerHTML = `
-      ✅ Relationship Approved<br><br>
-      ✅ Paulina Approved<br><br>
-      ✅ Mohamed Approved<br><br>
-      ❤️ Love Detected
-    `;
+        nextBtn.style.display = "none";
 
-    nextBtn.style.display = "none";
-
-  }
+        step = 3;
+    }
 
 });
