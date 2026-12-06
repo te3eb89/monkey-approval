@@ -11,7 +11,7 @@ nextBtn.addEventListener("click", () => {
 
   if (step === 1) {
 
-    monkey.src = "images/monkey-surprised.png";
+    monkey.src = "monkey-surprised.png";
 
     title.innerHTML = "DATA VERIFIED";
 
@@ -30,13 +30,13 @@ nextBtn.addEventListener("click", () => {
 
   else if (step === 2) {
 
-    monkey.src = "images/monkey-approves.png";
+    monkey.src = "monkey-approves.png";
 
     title.innerHTML = "FINAL REVIEW";
 
     message.innerHTML = `
-      After careful investigation,
-      the Monkey Council has reached
+      After careful investigation,<br><br>
+      the Monkey Council has reached<br><br>
       a unanimous decision.
     `;
 
@@ -46,7 +46,7 @@ nextBtn.addEventListener("click", () => {
 
   else if (step === 3) {
 
-    monkey.src = "images/monkey-celebrate.png";
+    monkey.src = "monkey-celebrate.png";
 
     title.innerHTML = "✅ MONKEY APPROVED";
 
