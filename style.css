@@ -1,58 +1,133 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  background: #121212;
-  color: white;
-  font-family: Arial, sans-serif;
-  min-height: 100vh;
+    min-height: 100vh;
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    background: linear-gradient(
+        -45deg,
+        #ff9a9e,
+        #fad0c4,
+        #fbc2eb,
+        #a18cd1
+    );
 
-  text-align: center;
+    background-size: 400% 400%;
+
+    animation: gradient 15s ease infinite;
+
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    overflow: hidden;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
 }
 
 .container {
-  width: 90%;
-  max-width: 450px;
-  padding: 20px;
+    width: 90%;
+    max-width: 450px;
+
+    background: rgba(255,255,255,0.15);
+
+    backdrop-filter: blur(10px);
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    color: white;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
 }
 
 #monkey {
-  width: 100%;
-  max-width: 280px;
-  border-radius: 20px;
-  margin-bottom: 25px;
+    width: 280px;
+    max-width: 100%;
+
+    border-radius: 20px;
+
+    margin-bottom: 20px;
 }
 
 #title {
-  font-size: 2rem;
-  margin-bottom: 20px;
-  color: #ffd54f;
+    margin-bottom: 15px;
+    font-size: 2rem;
 }
 
 #message {
-  font-size: 1.2rem;
-  line-height: 1.6;
-  margin-bottom: 30px;
+    font-size: 1.2rem;
+    line-height: 1.6;
+
+    margin-top: 15px;
+    margin-bottom: 25px;
 }
 
 #nextBtn {
-  background: #ffb300;
-  color: black;
-  border: none;
-  border-radius: 15px;
-  padding: 15px 30px;
-  font-size: 1.1rem;
-  font-weight: bold;
-  cursor: pointer;
+    background: white;
+    color: #7a3cff;
+
+    border: none;
+
+    padding: 15px 25px;
+
+    border-radius: 15px;
+
+    font-size: 1rem;
+
+    font-weight: bold;
+
+    cursor: pointer;
 }
 
-#nextBtn:hover {
-  background: #ffc107;
+#secretBtn {
+    margin-top: 15px;
+
+    background: transparent;
+
+    border: none;
+
+    color: white;
+
+    font-size: 0.9rem;
+
+    cursor: pointer;
+}
+
+#progressContainer {
+    width: 100%;
+    height: 15px;
+
+    background: rgba(255,255,255,0.3);
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+
+    height: 100%;
+
+    background: white;
+
+    transition: 1s;
 }
