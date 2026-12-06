@@ -1,32 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Monkey Approval System</title>
+    <title>Monkey Council Approval</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
 </head>
+
 <body>
 
-<div class="container">
+    <div class="hearts"></div>
 
-    <img id="monkey" src="./monkey-thinking.png" alt="Monkey">
+    <div class="container">
 
-    <h1 id="title">
-        OFFICIAL MONKEY RELATIONSHIP AUDIT
-    </h1>
+        <img id="monkey" src="./monkey-thinking.png" alt="Monkey">
 
-    <p id="message">
-        The Monkey Council is reviewing the current situation...
-    </p>
+        <h1 id="title">
+            MONKEY COUNCIL REVIEW
+        </h1>
 
-    <button id="nextBtn">
-        Begin Analysis
-    </button>
+        <div id="progressContainer">
+            <div id="progressBar"></div>
+        </div>
 
-</div>
+        <p id="message">
+            The Monkey Council is reviewing the current situation...
+        </p>
 
-<script src="./script.js"></script>
+        <button id="nextBtn">
+            Begin Analysis
+        </button>
+
+        <button id="secretBtn">
+            🍌 Classified Report
+        </button>
+
+    </div>
+
+    <script src="./script.js"></script>
 
 </body>
+
 </html>
